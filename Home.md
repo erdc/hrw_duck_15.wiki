@@ -33,8 +33,22 @@ Time | Topic | Presenter
 
 * Hex (OpenFOAM) mesh workflow and prototyp
 * Air-water-vv website/gallery discussion
-** tmpnb
-**
+  * plan for static website
+  * how to improve current (github presentation)
+  * animations
+  * ipython notebooks
+  * tmpnb
+* air-water-vv housekeeping
+  * wave module
+  * boundary condition module
+  * gauges module
+  * default parameters module (de-duplication of existing info)
+* profilign and optimization issues
+* automated regression testing setup
+* direction wave generation
+* full RANS testing, wall functions
+* air sinks/compressibilit
+
 ## Thursday, February 26
 
 ## Attendee List
