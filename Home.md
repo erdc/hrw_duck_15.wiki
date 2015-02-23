@@ -20,7 +20,7 @@ Time | Topic | Participants
 1930 | Dinner | All 
 
 ## Tuesday, February 24
-
+(Bob Guza arrives)
 Time | Topic | Presenter
 -----|-------|------------
 0830 | Discussion of Groundwater/Porous Media Tasks| 
@@ -31,7 +31,7 @@ Time | Topic | Presenter
 * No cost extension of current HRW project
 
 ## Wednesday, February 25
-
+(Matthew Farthing arrives)
 * Hex (OpenFOAM) mesh workflow and prototyp
 * Air-water-vv website/gallery discussion
   * plan for static website
