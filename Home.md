@@ -21,6 +21,7 @@ Time | Topic | Participants
 
 ## Tuesday, February 24
 (Bob Guza arrives)
+
 Time | Topic | Presenter
 -----|-------|------------
 0830 | Discussion of Groundwater/Porous Media Tasks| 
