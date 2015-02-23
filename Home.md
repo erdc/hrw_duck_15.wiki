@@ -26,7 +26,8 @@ Time | Topic | Presenter
 0830 | Discussion of Groundwater/Porous Media Tasks| 
 0900 | Discussion of Coastal Flooding Tasks | 
 
-* Hsu/Nikora papers
+* Hsu/Nikora papers on VARANS etc.
+* Sheet flow models of sediment
 * No cost extension of current HRW project
 
 ## Wednesday, February 25
